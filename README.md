@@ -26,12 +26,9 @@
 
 ---
 
-## 💻 Tech & Tools I Use  
+## 💻 My Coding Skills
 ⚡ **Languages:** Java, Kotlin
 
-⚡ **Tools:** IntelliJ IDEA, GitHub  
-
-⚡ **Minecraft Server Development:** Spigot, Paper, BungeeCord  
 ---
 
 ## 📫 Contact Me  
