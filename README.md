@@ -21,15 +21,14 @@
 
 ## 🌍 About Me  
 🔹 **From Switzerland** 🇨🇭  
-🔹 Passionate about **Minecraft server development, programming, and 3D printing**  
-🔹 Always learning and improving my **Java, JavaScript & plugin development skills**  
+🔹 Passionate about **Minecraft server development**  
+🔹 Always learning and improving my **Java, Kotlin & plugin development skills**  
 
 ---
 
 ## 💻 Tech & Tools I Use  
-⚡ **Languages:** Java, Bukkit API
+⚡ **Languages:** Java, Kotlin
 ⚡ **Minecraft Server Development:** Spigot, Paper, BungeeCord  
-⚡ **3D Printing:** Bambu Lab A1 Mini – Speed Printing 🚀  
 ⚡ **Tools:** IntelliJ IDEA, GitHub  
 
 ---
@@ -41,14 +40,12 @@
 ---
 
 ## 🌐 Servers I'm Developing For  
-🔹 [MaxeyTV](https://discord.gg/96CJ2UvtJM))  
+🔹 [MaxeyTV](https://discord.gg/96CJ2UvtJM)  
 
 ---
 
 ## 🚀 Fun Facts  
 🎮 Built and managed multiple **Minecraft servers**  
-🛠️ Created a **Smart Home System** for my room  
-⚡ Own a **super-fast 3D printer** and love experimenting with prints!  
 
 ---
 
