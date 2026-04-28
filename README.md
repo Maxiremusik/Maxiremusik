@@ -41,7 +41,7 @@
 ---
 
 ## 🌐 Servers I'm Developing For  
-🔹 [TradiaSMP(Main)](tradiasmp.com)  
+🔹 [MaxeyTV](https://discord.gg/96CJ2UvtJM))  
 
 ---
 
