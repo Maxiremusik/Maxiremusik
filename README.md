@@ -28,9 +28,10 @@
 
 ## 💻 Tech & Tools I Use  
 ⚡ **Languages:** Java, Kotlin
-⚡ **Tools:** IntelliJ IDEA, GitHub  
-⚡ **Minecraft Server Development:** Spigot, Paper, BungeeCord  
 
+⚡ **Tools:** IntelliJ IDEA, GitHub  
+
+⚡ **Minecraft Server Development:** Spigot, Paper, BungeeCord  
 ---
 
 ## 📫 Contact Me  
