@@ -14,14 +14,14 @@
 </h1>
 
 <p align="center">
-  🚀 Minecraft Developer | 🎮 Server Administrator | 🖥️ Programmer 
+  🚀 Minecraft Developer | 🎮 Server Administrator | 🖥️ Moderation
 </p>  
 
 ---
 
 ## 🌍 About Me  
 🔹 **From Switzerland** 🇨🇭  
-🔹 Passionate about **Minecraft server development**  
+🔹 Passionate about **AI**  
 🔹 Always learning and improving my **Java, Kotlin & plugin development skills**  
 
 ---
